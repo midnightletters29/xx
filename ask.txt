@@ -1,0 +1,21 @@
+import React from "react";
+
+interface AskValentineProps {
+  onYes: () => void;
+}
+
+const AskValentine: React.FC<AskValentineProps> = ({ onYes }) => {
+  return (
+    <div className="flex flex-col items-center justify-center h-full">
+      <h1 className="text-4xl mb-4">Will you be my Valentine?</h1>
+      <button
+        onClick={onYes}
+        className="px-4 py-2 bg-green-500 text-white rounded"
+      >
+        Yes
+      </button>
+    </div>
+  );
+};
+
+export default AskValentine;

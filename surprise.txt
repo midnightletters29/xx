@@ -1,0 +1,12 @@
+import React from "react";
+
+const Surprise: React.FC = () => {
+  return (
+    <div className="flex flex-col items-center justify-center h-full">
+      <h1 className="text-5xl handwriting text-red-600 mb-4">🎉 Surprise! 🎉</h1>
+      <p>Enjoy your Valentine!</p>
+    </div>
+  );
+};
+
+export default Surprise;

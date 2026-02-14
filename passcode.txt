@@ -1,0 +1,40 @@
+import React, { useState } from "react";
+
+interface PasscodeProps {
+  onCorrect: () => void;
+}
+
+const Passcode: React.FC<PasscodeProps> = ({ onCorrect }) => {
+  const [input, setInput] = useState("");
+
+  const correctCode = "1234"; // replace with your code
+
+  const handleSubmit = () => {
+    if (input === correctCode) {
+      onCorrect();
+    } else {
+      alert("Wrong passcode!");
+    }
+  };
+
+  return (
+    <div className="flex flex-col items-center justify-center h-full">
+      <h1 className="text-4xl mb-4">Enter Passcode</h1>
+      <input
+        type="password"
+        value={input}
+        onChange={(e) => setInput(e.target.value)}
+        className="border p-2 mb-2 rounded"
+        placeholder="Passcode"
+      />
+      <button
+        onClick={handleSubmit}
+        className="px-4 py-2 bg-blue-500 text-white rounded"
+      >
+        Enter
+      </button>
+    </div>
+  );
+};
+
+export default Passcode;
